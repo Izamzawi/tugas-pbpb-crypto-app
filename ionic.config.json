@@ -1,0 +1,7 @@
+{
+  "name": "tugas3-crypto-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
