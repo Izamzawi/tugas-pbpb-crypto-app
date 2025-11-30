@@ -1,2 +1,61 @@
 /* For information on how to create your own theme, please refer to:
 http://ionicframework.com/docs/theming/ */
+
+:root {
+  /* PRIMARY COLORS */
+  --primary-dark: #1E1E2E;           /* Main background */
+  --primary-darker: #16161F;         /* Darker sections */
+  --primary-light: #2A2A3E;          /* Cards, elevated surfaces */
+  
+  /* ACCENT COLORS */
+  --accent-cyan: #00D9B8;            /* Main accent - teal/cyan for modern tech feel */
+  --accent-cyan-light: #33E3C6;      /* Lighter cyan - hover states */
+  --accent-cyan-dark: #00B89F;       /* Darker cyan - active states */
+  
+  /* MARKET COLORS (Essential for Crypto) */
+  --success-green: #00C853;          /* Positive values, gains, buy actions */
+  --success-light: #4ADE80;          /* Light green for backgrounds */
+  --danger-red: #FF5252;             /* Negative values, losses, sell actions */
+  --danger-light: #FF7B7B;           /* Light red for backgrounds */
+  --warning-yellow: #FFB800;         /* Warnings, pending states */
+  --warning-light: #FFC93F;          /* Light yellow for backgrounds */
+  
+  /* BACKGROUNDS */
+  --bg-primary: #1E1E2E;             /* Main background */
+  --bg-secondary: #2A2A3E;           /* Cards, panels */
+  --bg-tertiary: #34344A;            /* Elevated cards */
+  --bg-hover: #3A3A50;               /* Hover state backgrounds */
+  --bg-input: #252535;               /* Input fields */
+  
+  /* TEXT COLORS */
+  --text-primary: #F8FAFC;           /* Main text - bright white */
+  --text-secondary: #B4B4C8;         /* Secondary text, labels */
+  --text-tertiary: #8484A0;          /* Tertiary text, placeholders */
+  --text-muted: #64647B;             /* Very subtle text */
+  --text-on-accent: #1A1A1A;         /* Text on cyan backgrounds */
+  
+  /* BORDERS & DIVIDERS */
+  --border-light: #3A3A50;           /* Subtle borders */
+  --border-medium: #4A4A60;          /* Medium borders */
+  --border-accent: #00D9B8;          /* Accent borders */
+  
+  /* SPECIAL COLORS */
+  --purple-accent: #7B68EE;          /* Purple for special features */
+  --gold: #F59E0B;                   /* Premium, VIP badges */
+  --info-blue: #3B82F6;              /* Information messages */
+  
+  /* SHADOWS */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --glow-cyan: 0 0 20px rgba(0, 217, 184, 0.3);
+  --glow-green: 0 0 20px rgba(0, 200, 83, 0.3);
+  --glow-red: 0 0 20px rgba(255, 82, 82, 0.3);
+  
+  /* GRADIENTS */
+  --gradient-primary: linear-gradient(135deg, #1E1E2E 0%, #2A2A3E 100%);
+  --gradient-cyan: linear-gradient(135deg, #00D9B8 0%, #00B89F 100%);
+  --gradient-success: linear-gradient(135deg, #00C853 0%, #00E676 100%);
+  --gradient-card: linear-gradient(180deg, #2A2A3E 0%, #34344A 100%);
+  --gradient-hero: linear-gradient(135deg, #1E1E2E 0%, #7B68EE 100%);
+}
